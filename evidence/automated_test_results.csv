@@ -1,0 +1,3 @@
+Control_ID,Control_Name,Result,Evidence_Summary,Tested_At
+PM-01,Vulnerability Patching,PASS,0 vulnerable packages found,2026-12-02 20:06:25 UTC
+PM-02,SSH Root Login Hardening,FAIL,Failed check: SSH-7408|Consider hardening SSH configuration|AllowTcpForwarding (set YES to NO)|-|,2026-12-02 20:06:25 UTC
